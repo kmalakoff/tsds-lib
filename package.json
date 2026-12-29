@@ -1,6 +1,6 @@
 {
   "name": "tsds-lib",
-  "version": "1.24.2",
+  "version": "1.24.3",
   "description": "Development stack for TypeScript libraries",
   "keywords": [
     "c8",
